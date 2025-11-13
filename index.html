@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portafolio - Nombre Apellido</title>
+
+</head>
+<body>
+  <header class="container">
+    <!-- Encabezado con nombre y lema e imagen -->
+    <h1 id="nombre">Stefany Brigette Montenegro Guzman </h1>
+    <p id="lema">Estudiante de Ingeniería en Sistemas, Apasionada por el desarrollo web</p>
+    <img class="avatar" src="imagen/avatar.jpg" alt="Foto de mi persona" />
+  </header>
+
+  <!-- Menú de navegación con enlaces internos -->
+  <nav class="contenedor" aria-label="Navegación principal">
+    <ul>
+      <li><a href="#sobremi">Sobre mí</a></li>
+      <li><a href="#intereses">Intereses</a></li>
+      <li><a href="#habilidades">Habilidades</a></li>
+      <li><a href="#multimedia">Multimedia</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main class="contenedor">
+    <!-- Sección Sobre mí con uso de strong, em, mark -->
+    <section id="sobremi">
+      <h2>Sobre mí</h2>
+      <!-- Descripción personal: usa etiquetas semánticas y de énfasis -->
+      <p>
+        Hola, soy <strong>Stefany Montenegro</strong>, estudiante del tercer semestre de <em>Ingeniería en Sistemas</em>.
+        Me interesa aprender <mark>desarrollo web</mark> y accesibilidad. Soy una persona responsable y creativa,
+        con ganas de mejorar cada día.
+      </p>
+      <p>
+        Actualmente vivo en <strong>Montalvo</strong> y me gustaría mudarme a <em>Quito</em> para estudiar y trabajar mientras me especializo en software.
+      </p>
+    </section>
+
+    <!-- Lista de intereses o logros -->
+    <section id="intereses">
+      <h2>Intereses y logros</h2>
+      <!-- Lista no ordenada -->
+      <ul>
+        <li>🖥️ Aprender Java y programación orientada a objetos</li>
+        <li>📚 Mejorar mi inglés y obtener una beca</li>
+        <li>🏠 Buscar una pasantia en Guayaquil</li>
+        <li>🎨 Proyecto: <em>Panadería Sonora</em> — sitio accesible con audio para recetas</li>
+      </ul>
+    </section>
+
+    <!-- Tabla de habilidades con thead, tbody y tfoot -->
+    <section id="habilidades">
+      <h2>Habilidades</h2>
+      <table aria-describedby="tabla-habilidades">
+        <caption id="tabla-habilidades">Tabla de habilidades y nivel</caption>
+        <thead>
+          <tr>
+            <th>Habilidad</th>
+            <th>Nivel</th>
+            <th>Comentarios</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>HTML5 &amp; CSS3</td>
+            <td>Intermedio</td>
+            <td>Diseño responsive y semántica</td>
+          </tr>
+          <tr>
+            <td>Java (bases)</td>
+            <td>Básico</td>
+            <td>Seminarios y listas</td>
+          </tr>
+          <tr>
+            <td>Accesibilidad</td>
+            <td>En desarrollo</td>
+            <td>Proyecto Panadería Sonora</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="3">Sigo aprendiendo y practicando cada semana.</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <!-- Multimedia -->
+    <section id="multimedia">
+      <h2>Multimedia</h2>
+      <p>Escucha mi presentación:</p>
+      <audio controls preload="metadata">
+        <source src="imagen/Grabación.m4a" type="audio/mpeg">
+        Tu navegador no soporta la reproducción de audio.
+      </audio>
+    </section>
+
+    <!-- Formulario de contacto con validación HTML5 -->
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <!-- El formulario no envía a un servidor real por defecto; puedes configurar action y method o usar GitHub Pages + Formspree/Netlify Forms -->
+      <form id="form-contacto" action="#" method="post" novalidate>
+        <!-- Nombre (requerido) -->
+        <label for="nombre-input">Nombre completo *</label><br>
+        <input id="nombre-input" name="nombre" type="text" placeholder="Tu nombre" required minlength="3"><br><br>
+
+        <!-- Correo (validación por tipo) -->
+        <label for="email">Correo electrónico *</label><br>
+        <input id="email" name="email" type="email" placeholder="ejemplo@correo.com" required><br><br>
+
+        <!-- Edad (número con mínimo) -->
+        <label for="edad">Edad *</label><br>
+        <input id="edad" name="edad" type="number" min="14" max="120" required><br><br>
+
+        <!-- Género (select) -->
+        <label for="genero">Género</label><br>
+        <select id="genero" name="genero">
+          <option value="">-- Selecciona --</option>
+          <option value="femenino">Femenino</option>
+          <option value="masculino">Masculino</option>
+          <option value="otro">Otro</option>
+          <option value="nospref">Prefiero no decir</option>
+        </select><br><br>
+
+        <!-- Intereses (checkboxes) -->
+        <fieldset>
+          <legend>Intereses (marca los que apliquen)</legend>
+          <label><input type="checkbox" name="intereses" value="programacion"> Programación</label><br>
+          <label><input type="checkbox" name="intereses" value="ingles"> Inglés</label><br>
+          <label><input type="checkbox" name="intereses" value="bienesraices"> Bienes raíces</label>
+        </fieldset>
+        <br>
+
+        <!-- Comentarios -->
+        <label for="comentarios">Comentarios</label><br>
+        <textarea id="comentarios" name="comentarios" rows="4" placeholder="Escribe un mensaje" maxlength="500"></textarea><br><br>
+
+        <!-- Botón de envío -->
+        <button type="submit">Enviar</button>
+      </form>
+
+    </section>
+
+  </main>
+
+  <footer class="container">
+   
+    <p>&copy; <span id="anio"></span> Stefany Montenegro. Todos los derechos reservados.</p>
+    <p>Redes: <a href="https://www.linkedin.com/feed/" aria-label="LinkedIn">LinkedIn</a> | <a href="https://github.com/" aria-label="GitHub">GitHub</a></p>
+  </footer>
+</body>
+</html>
